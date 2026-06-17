@@ -1,0 +1,53 @@
+1)
+name = "thanvitha"
+age = 18
+city = "ananthapur"
+print(name)
+print(age)
+print(city)
+
+2)
+college_name = "MITS"
+print(f"I study at {college_name}")
+
+3)
+first_name = "thanvitha"
+last_name = "somalaraju"
+print(first_name + " " + last_name)
+
+4)
+language = "python"
+print(language[0])
+print(language[5])
+
+5)
+print(len("programming"))
+
+6)
+item = "laptop"
+price = 50000
+print(f"The {item} costs {price}/-")
+
+7)
+print("html\n")
+print("css\n")
+print("javascript\n")
+print("python\n")
+
+8)
+print("name \t marks")
+print("ram \t 90")
+print("sita \t 95")
+
+9)
+city = "nellore"
+print(f"welcome to {city}")
+
+10)
+name  = "thanvitha"
+age = 18
+city= "ananthapur"
+print("hello!")
+print(f"My name is {name}")
+print(f"I am {age} years old")
+print(f"I am from {city}")
